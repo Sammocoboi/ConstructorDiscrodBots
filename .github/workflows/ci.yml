@@ -97,7 +97,6 @@ jobs:
   frontend:
     name: Frontend (placeholder)
     runs-on: ubuntu-latest
-    if: ${{ hashFiles('frontend/package.json') != '' && hashFiles('frontend/src/**') != '' }}
     defaults:
       run:
         working-directory: frontend
